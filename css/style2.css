@@ -1,0 +1,36 @@
+.rosa_ret1{
+    width: 900px;
+    height: 90px;
+    background-color: #5fd482;
+
+}
+.rosa_ret2{
+    width: 900px;
+    height: 90px;
+    background-color: #5fd482;
+
+}
+.CAIXA{
+    width: 900px;
+    height: 200px;
+    background-color: #ffffff;
+    display: flex;
+    justify-content: space-between;
+
+}
+.cx01{
+    width: 250px;
+    height: 200px;
+    background-color: #ffacf4;
+}
+.cx02{
+    width: 250px;
+    height: 200px;
+    background-color: #ffacf4;
+}
+.cx03{
+    width: 250px;
+    height: 200px;
+    background-color: #ffacf4;
+}
+
